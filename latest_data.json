@@ -1,24 +1,13 @@
 [
   {
-    "id": "6b24aaa2356dabb25c64b720",
-    "username": "alunwarn",
-    "branch": "thread-local-bounds",
-    "llr": 2.662354594174721,
-    "wins": 49657,
-    "losses": 49092,
-    "draws": 94675,
-    "workers": 45,
-    "sprtElo0": 0.5
-  },
-  {
     "id": "6b31ec7d9c2511510e77d503",
     "username": "linrock",
     "branch": "simp-neon-helpers",
-    "llr": 1.411567733451602,
-    "wins": 17736,
-    "losses": 17693,
-    "draws": 35035,
-    "workers": 0,
+    "llr": 2.3367650871555496,
+    "wins": 19570,
+    "losses": 19460,
+    "draws": 38634,
+    "workers": 10,
     "sprtElo0": -1.75
   },
   {
@@ -33,14 +22,14 @@
     "sprtElo0": 0
   },
   {
-    "id": "6b2a423d718fdce2b2196c4d",
-    "username": "rn",
-    "branch": "effort-transpositions",
-    "llr": 0.9310987908937949,
-    "wins": 41578,
-    "losses": 41249,
-    "draws": 93301,
-    "workers": 3,
+    "id": "6b34e777a417f7728a1cdae0",
+    "username": "0x539",
+    "branch": "arm-gcc-fix",
+    "llr": 0.879295355609437,
+    "wins": 2565,
+    "losses": 2481,
+    "draws": 4906,
+    "workers": 0,
     "sprtElo0": 0
   },
   {
@@ -55,124 +44,36 @@
     "sprtElo0": 0
   },
   {
+    "id": "6b3676f6aa4fe0e79e71f902",
+    "username": "shawnxu",
+    "branch": "test1810",
+    "llr": 0.717759176275295,
+    "wins": 3143,
+    "losses": 3065,
+    "draws": 6048,
+    "workers": 65,
+    "sprtElo0": 0
+  },
+  {
     "id": "6b33a6c29c2511510e77d6bd",
     "username": "asherhawk",
     "branch": "qsearch-capthist-see",
-    "llr": 0.762897111627763,
-    "wins": 30366,
-    "losses": 30132,
-    "draws": 59822,
+    "llr": 0.5512787585769418,
+    "wins": 39860,
+    "losses": 39591,
+    "draws": 78309,
     "workers": 0,
     "sprtElo0": 0
   },
   {
-    "id": "6b35e9897628cc4accf9b238",
-    "username": "penneponne",
-    "branch": "c2s/10b-tm-reply-surprise-balanced",
-    "llr": 0.7599837377887287,
-    "wins": 1516,
-    "losses": 1448,
-    "draws": 2952,
-    "workers": 64,
-    "sprtElo0": 0.5
-  },
-  {
-    "id": "6b34e777a417f7728a1cdae0",
-    "username": "0x539",
-    "branch": "arm-gcc-fix",
-    "llr": 0.6317448962026027,
-    "wins": 1368,
-    "losses": 1310,
-    "draws": 2570,
-    "workers": 7,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b2fe94bf71068189eef29d0",
-    "username": "ElephantMuse",
-    "branch": "ttPv-history-bonus-b",
-    "llr": 0.557120508932839,
-    "wins": 21695,
-    "losses": 21527,
-    "draws": 42826,
+    "id": "6b3524f3a417f7728a1cdb11",
+    "username": "Vizvezdenec",
+    "branch": "nmpReturnSE1",
+    "llr": 0.4908128322097486,
+    "wins": 118624,
+    "losses": 117917,
+    "draws": 236163,
     "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b31132f9c2511510e77d317",
-    "username": "Imranqsl212",
-    "branch": "branch-6864",
-    "llr": 0.5356009512020083,
-    "wins": 17891,
-    "losses": 17753,
-    "draws": 35428,
-    "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b1eac8d9d928429d7ec5915",
-    "username": "CoderProandTester",
-    "branch": "hindsight/reduction",
-    "llr": 0.490617587728781,
-    "wins": 93323,
-    "losses": 92555,
-    "draws": 185090,
-    "workers": 5,
-    "sprtElo0": 0.5
-  },
-  {
-    "id": "6b3256ff9c2511510e77d568",
-    "username": "Mineta",
-    "branch": "test/bdd7e18e/1",
-    "llr": 0.4702933691105442,
-    "wins": 16026,
-    "losses": 15903,
-    "draws": 31655,
-    "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b30bbda9c2511510e77d21d",
-    "username": "fwoodruff",
-    "branch": "hash-cutoff-credit",
-    "llr": 0.3995705393289963,
-    "wins": 18783,
-    "losses": 18645,
-    "draws": 36748,
-    "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b31624d9c2511510e77d402",
-    "username": "fwoodruff",
-    "branch": "window-grid",
-    "llr": 0.3930059271115851,
-    "wins": 14154,
-    "losses": 14042,
-    "draws": 27900,
-    "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b2c3856718fdce2b2196dd3",
-    "username": "feeling4vibes",
-    "branch": "test/mp-bonus-for-attacking-the-opponent-3",
-    "llr": 0.38586428357072095,
-    "wins": 44369,
-    "losses": 44087,
-    "draws": 87256,
-    "workers": 10,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b343b95a417f7728a1cd9f3",
-    "username": "nullmovelab",
-    "branch": "laterality-lmr",
-    "llr": 0.3739872190066647,
-    "wins": 6174,
-    "losses": 6108,
-    "draws": 12198,
-    "workers": 10,
     "sprtElo0": 0
   },
   {
@@ -187,46 +88,35 @@
     "sprtElo0": 0
   },
   {
-    "id": "6b24638501de54bfcf119ca9",
-    "username": "Gruenerapfel",
-    "branch": "codex/previous-score-only",
-    "llr": 0.3537858470213726,
-    "wins": 38881,
-    "losses": 39006,
-    "draws": 77825,
+    "id": "6b2c3856718fdce2b2196dd3",
+    "username": "feeling4vibes",
+    "branch": "test/mp-bonus-for-attacking-the-opponent-3",
+    "llr": 0.33301997253242865,
+    "wins": 44649,
+    "losses": 44370,
+    "draws": 87781,
     "workers": 0,
-    "sprtElo0": -1.75
+    "sprtElo0": 0
   },
   {
     "id": "6b312fb19c2511510e77d364",
     "username": "THRedLeader",
     "branch": "time-management-effort-slope",
-    "llr": 0.3302806384747978,
-    "wins": 18146,
-    "losses": 18022,
-    "draws": 36120,
-    "workers": 1,
+    "llr": 0.29036294498656884,
+    "wins": 18187,
+    "losses": 18066,
+    "draws": 36227,
+    "workers": 0,
     "sprtElo0": 0
   },
   {
-    "id": "6b345b61a417f7728a1cda07",
-    "username": "Fisherman",
-    "branch": "SortBias",
-    "llr": 0.32194895904566945,
-    "wins": 9244,
-    "losses": 9165,
-    "draws": 18263,
-    "workers": 16,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b32d94d9c2511510e77d60a",
-    "username": "jimaster",
-    "branch": "nn-margin-nullmove-reduction",
-    "llr": 0.29066574136815404,
-    "wins": 11480,
-    "losses": 11391,
-    "draws": 22793,
+    "id": "6b31624d9c2511510e77d402",
+    "username": "fwoodruff",
+    "branch": "window-grid",
+    "llr": 0.2837028744209239,
+    "wins": 14561,
+    "losses": 14456,
+    "draws": 28743,
     "workers": 0,
     "sprtElo0": 0
   },
@@ -264,6 +154,17 @@
     "sprtElo0": 0
   },
   {
+    "id": "6b30bbda9c2511510e77d21d",
+    "username": "fwoodruff",
+    "branch": "hash-cutoff-credit",
+    "llr": 0.22607714139698762,
+    "wins": 18900,
+    "losses": 18776,
+    "draws": 36980,
+    "workers": 0,
+    "sprtElo0": 0
+  },
+  {
     "id": "6b3195f19c2511510e77d447",
     "username": "linrock",
     "branch": "neon-nnz-mask",
@@ -275,6 +176,17 @@
     "sprtElo0": -1.75
   },
   {
+    "id": "6b345b61a417f7728a1cda07",
+    "username": "Fisherman",
+    "branch": "SortBias",
+    "llr": 0.15964283179760352,
+    "wins": 10265,
+    "losses": 10194,
+    "draws": 20309,
+    "workers": 0,
+    "sprtElo0": 0
+  },
+  {
     "id": "6b2fc780f71068189eef29b9",
     "username": "ianfab",
     "branch": "ttmhx",
@@ -282,28 +194,6 @@
     "wins": 19699,
     "losses": 19577,
     "draws": 39508,
-    "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b3524faa417f7728a1cdb13",
-    "username": "THRedLeader",
-    "branch": "tm-weight-root-changes",
-    "llr": 0.1214813939903502,
-    "wins": 663,
-    "losses": 650,
-    "draws": 1343,
-    "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b3524f3a417f7728a1cdb11",
-    "username": "Vizvezdenec",
-    "branch": "nmpReturnSE1",
-    "llr": 0.07128689022902607,
-    "wins": 922,
-    "losses": 911,
-    "draws": 1815,
     "workers": 0,
     "sprtElo0": 0
   },
@@ -319,24 +209,24 @@
     "sprtElo0": 0.5
   },
   {
-    "id": "6b32158a9c2511510e77d51e",
-    "username": "Benroc",
-    "branch": "relative-eval-gain",
-    "llr": 0.0472014530045365,
-    "wins": 5058,
-    "losses": 5016,
-    "draws": 9474,
+    "id": "6b3587a97628cc4accf9af82",
+    "username": "ianfab",
+    "branch": "lmr_quiet_record",
+    "llr": 0.04155213576260385,
+    "wins": 238,
+    "losses": 233,
+    "draws": 489,
     "workers": 0,
-    "sprtElo0": 0.5
+    "sprtElo0": 0
   },
   {
-    "id": "6b3426cba417f7728a1cd9d6",
-    "username": "HappyNoah",
-    "branch": "lmr-history-reciprocal-17bit-cached",
-    "llr": 0.04031570626079195,
-    "wins": 4259,
-    "losses": 4233,
-    "draws": 8628,
+    "id": "6b343b95a417f7728a1cd9f3",
+    "username": "nullmovelab",
+    "branch": "laterality-lmr",
+    "llr": 0.029123122928510478,
+    "wins": 7119,
+    "losses": 7077,
+    "draws": 14028,
     "workers": 0,
     "sprtElo0": 0
   },
@@ -352,70 +242,26 @@
     "sprtElo0": 0
   },
   {
-    "id": "6b354f09a417f7728a1cdb3e",
-    "username": "sohanbhat",
-    "branch": "researched-move-history",
-    "llr": 0,
-    "wins": 0,
-    "losses": 0,
-    "draws": 0,
+    "id": "6b35f10c7628cc4accf9b23c",
+    "username": "linrock",
+    "branch": "pre-tt-see",
+    "llr": 0.016790603664971263,
+    "wins": 133,
+    "losses": 131,
+    "draws": 216,
     "workers": 0,
     "sprtElo0": 0
   },
   {
-    "id": "6b354f95a417f7728a1cdb40",
-    "username": "fwoodruff",
-    "branch": "keep-deeper-hash",
-    "llr": 0,
-    "wins": 0,
-    "losses": 0,
-    "draws": 0,
-    "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b3559b3b484b58520d3fea7",
-    "username": "ianfab",
-    "branch": "se_effort",
-    "llr": 0,
-    "wins": 0,
-    "losses": 0,
-    "draws": 0,
-    "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b3578077628cc4accf9af71",
-    "username": "fwoodruff",
-    "branch": "window-grid-17",
-    "llr": 0,
-    "wins": 0,
-    "losses": 0,
-    "draws": 0,
-    "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b3587a97628cc4accf9af82",
-    "username": "ianfab",
-    "branch": "lmr_quiet_record",
-    "llr": 0,
-    "wins": 0,
-    "losses": 0,
-    "draws": 0,
-    "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b3591ee7628cc4accf9af94",
-    "username": "Benroc",
-    "branch": "lmr-child-eval",
-    "llr": 0,
-    "wins": 0,
-    "losses": 0,
-    "draws": 0,
-    "workers": 0,
-    "sprtElo0": 0
+    "id": "6b35ddfa7628cc4accf9b205",
+    "username": "shawnxu",
+    "branch": "test1810",
+    "llr": 0.0037776147436192433,
+    "wins": 83,
+    "losses": 83,
+    "draws": 138,
+    "workers": 2,
+    "sprtElo0": -1.75
   },
   {
     "id": "6b3595607628cc4accf9afa4",
@@ -429,86 +275,9 @@
     "sprtElo0": 0.5
   },
   {
-    "id": "6b359ad47628cc4accf9afac",
-    "username": "kraftyrocks",
-    "branch": "taper-aspiration-stc",
-    "llr": 0,
-    "wins": 0,
-    "losses": 0,
-    "draws": 0,
-    "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b359c3f7628cc4accf9afb4",
-    "username": "fauzi2",
-    "branch": "pickmo",
-    "llr": 0,
-    "wins": 0,
-    "losses": 0,
-    "draws": 0,
-    "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b359cc17628cc4accf9afb6",
-    "username": "fauzi2",
-    "branch": "pickmo1",
-    "llr": 0,
-    "wins": 0,
-    "losses": 0,
-    "draws": 0,
-    "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b359d227628cc4accf9afbb",
-    "username": "fauzi2",
-    "branch": "pickmo2",
-    "llr": 0,
-    "wins": 0,
-    "losses": 0,
-    "draws": 0,
-    "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b359d347628cc4accf9afbd",
-    "username": "fauzi2",
-    "branch": "pickmo3",
-    "llr": 0,
-    "wins": 0,
-    "losses": 0,
-    "draws": 0,
-    "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b35ddfa7628cc4accf9b205",
-    "username": "shawnxu",
-    "branch": "test1810",
-    "llr": 0,
-    "wins": 0,
-    "losses": 0,
-    "draws": 0,
-    "workers": 0,
-    "sprtElo0": -1.75
-  },
-  {
-    "id": "6b35e86e7628cc4accf9b231",
-    "username": "linrock",
-    "branch": "prefetch-quiet-hist",
-    "llr": 0,
-    "wins": 0,
-    "losses": 0,
-    "draws": 0,
-    "workers": 0,
-    "sprtElo0": 0
-  },
-  {
-    "id": "6b35f10c7628cc4accf9b23c",
-    "username": "linrock",
-    "branch": "pre-tt-see",
+    "id": "6b367fe6aa4fe0e79e71fb10",
+    "username": "namahanna",
+    "branch": "cv-emadn-rfplmr",
     "llr": 0,
     "wins": 0,
     "losses": 0,
@@ -539,6 +308,17 @@
     "sprtElo0": 0.5
   },
   {
+    "id": "6b3591ee7628cc4accf9af94",
+    "username": "Benroc",
+    "branch": "lmr-child-eval",
+    "llr": -0.03447754135491041,
+    "wins": 1422,
+    "losses": 1417,
+    "draws": 2921,
+    "workers": 0,
+    "sprtElo0": 0
+  },
+  {
     "id": "6b32150c9c2511510e77d519",
     "username": "Omed",
     "branch": "search_optimize_2",
@@ -550,26 +330,70 @@
     "sprtElo0": 0
   },
   {
-    "id": "6b35d3277628cc4accf9b1f2",
-    "username": "vsnehank",
-    "branch": "simplify-multicut-correction",
-    "llr": -0.0507285416458395,
-    "wins": 14,
-    "losses": 18,
-    "draws": 28,
+    "id": "6b359ad47628cc4accf9afac",
+    "username": "kraftyrocks",
+    "branch": "taper-aspiration-stc",
+    "llr": -0.04874515347360071,
+    "wins": 210,
+    "losses": 213,
+    "draws": 409,
     "workers": 0,
-    "sprtElo0": -1.75
+    "sprtElo0": 0
   },
   {
     "id": "6b353b1fa417f7728a1cdb26",
     "username": "shawnxu",
     "branch": "test1808",
-    "llr": -0.05538432838746049,
-    "wins": 561,
-    "losses": 568,
-    "draws": 1107,
+    "llr": -0.05458089193533379,
+    "wins": 580,
+    "losses": 587,
+    "draws": 1145,
     "workers": 0,
     "sprtElo0": -1.75
+  },
+  {
+    "id": "6b354f09a417f7728a1cdb3e",
+    "username": "sohanbhat",
+    "branch": "researched-move-history",
+    "llr": -0.05606845696875636,
+    "wins": 128,
+    "losses": 132,
+    "draws": 220,
+    "workers": 0,
+    "sprtElo0": 0
+  },
+  {
+    "id": "6b3256ff9c2511510e77d568",
+    "username": "Mineta",
+    "branch": "test/bdd7e18e/1",
+    "llr": -0.06355059455615078,
+    "wins": 16952,
+    "losses": 16867,
+    "draws": 33605,
+    "workers": 0,
+    "sprtElo0": 0
+  },
+  {
+    "id": "6b3578077628cc4accf9af71",
+    "username": "fwoodruff",
+    "branch": "window-grid-17",
+    "llr": -0.07404539833168214,
+    "wins": 55,
+    "losses": 61,
+    "draws": 108,
+    "workers": 0,
+    "sprtElo0": 0
+  },
+  {
+    "id": "6b362483331a3068d26b8ee9",
+    "username": "ianfab",
+    "branch": "se_corrhist",
+    "llr": -0.07490304844971828,
+    "wins": 88,
+    "losses": 94,
+    "draws": 170,
+    "workers": 0,
+    "sprtElo0": 0
   },
   {
     "id": "6b3165169c2511510e77d404",
@@ -594,28 +418,6 @@
     "sprtElo0": -1.75
   },
   {
-    "id": "6b35ba0a7628cc4accf9aff7",
-    "username": "shawnxu",
-    "branch": "test1809",
-    "llr": -0.10071669056681269,
-    "wins": 2292,
-    "losses": 2283,
-    "draws": 4283,
-    "workers": 46,
-    "sprtElo0": 0.5
-  },
-  {
-    "id": "6b30facd9c2511510e77d2ed",
-    "username": "0x539",
-    "branch": "i16-rb",
-    "llr": -0.10110962250216195,
-    "wins": 10533,
-    "losses": 10582,
-    "draws": 20771,
-    "workers": 0,
-    "sprtElo0": -1.75
-  },
-  {
     "id": "6b35489ca417f7728a1cdb34",
     "username": "vsnehank",
     "branch": "quiet-sibling-record",
@@ -623,6 +425,17 @@
     "wins": 119,
     "losses": 129,
     "draws": 232,
+    "workers": 0,
+    "sprtElo0": 0
+  },
+  {
+    "id": "6b359cc17628cc4accf9afb6",
+    "username": "fauzi2",
+    "branch": "pickmo1",
+    "llr": -0.12155868654051298,
+    "wins": 115,
+    "losses": 125,
+    "draws": 240,
     "workers": 0,
     "sprtElo0": 0
   },
@@ -638,6 +451,28 @@
     "sprtElo0": 0
   },
   {
+    "id": "6b31132f9c2511510e77d317",
+    "username": "Imranqsl212",
+    "branch": "branch-6864",
+    "llr": -0.13573660988154834,
+    "wins": 20310,
+    "losses": 20213,
+    "draws": 40373,
+    "workers": 0,
+    "sprtElo0": 0
+  },
+  {
+    "id": "6b359d347628cc4accf9afbd",
+    "username": "fauzi2",
+    "branch": "pickmo3",
+    "llr": -0.14874259061444642,
+    "wins": 113,
+    "losses": 125,
+    "draws": 242,
+    "workers": 0,
+    "sprtElo0": 0
+  },
+  {
     "id": "6b345b31a417f7728a1cda05",
     "username": "Fisherman",
     "branch": "SortBias",
@@ -645,6 +480,17 @@
     "wins": 3006,
     "losses": 3003,
     "draws": 6055,
+    "workers": 0,
+    "sprtElo0": 0
+  },
+  {
+    "id": "6b3524faa417f7728a1cdb13",
+    "username": "THRedLeader",
+    "branch": "tm-weight-root-changes",
+    "llr": -0.187625954875579,
+    "wins": 928,
+    "losses": 938,
+    "draws": 1910,
     "workers": 0,
     "sprtElo0": 0
   },
@@ -671,15 +517,37 @@
     "sprtElo0": 0
   },
   {
-    "id": "6b359ea07628cc4accf9afc5",
-    "username": "feeling4vibes",
-    "branch": "test/tweak-score-improvement-reduction-3-reb",
-    "llr": -0.22205253966507252,
-    "wins": 194,
-    "losses": 210,
-    "draws": 388,
-    "workers": 0,
+    "id": "6b35ba0a7628cc4accf9aff7",
+    "username": "shawnxu",
+    "branch": "test1809",
+    "llr": -0.2107219162461287,
+    "wins": 4665,
+    "losses": 4647,
+    "draws": 8740,
+    "workers": 1,
     "sprtElo0": 0.5
+  },
+  {
+    "id": "6b354f95a417f7728a1cdb40",
+    "username": "fwoodruff",
+    "branch": "keep-deeper-hash",
+    "llr": -0.227508318722602,
+    "wins": 272,
+    "losses": 290,
+    "draws": 558,
+    "workers": 0,
+    "sprtElo0": 0
+  },
+  {
+    "id": "6b359d227628cc4accf9afbb",
+    "username": "fauzi2",
+    "branch": "pickmo2",
+    "llr": -0.23046885909820045,
+    "wins": 387,
+    "losses": 403,
+    "draws": 810,
+    "workers": 0,
+    "sprtElo0": 0
   },
   {
     "id": "6b31da1e9c2511510e77d4e4",
@@ -715,14 +583,47 @@
     "sprtElo0": 0
   },
   {
-    "id": "6b343a33a417f7728a1cd9ee",
-    "username": "penneponne",
-    "branch": "c2s/68d-mainhist-threats-compact",
-    "llr": -0.38064680929356987,
-    "wins": 2204,
-    "losses": 2217,
-    "draws": 4333,
+    "id": "6b361e167628cc4accf9b244",
+    "username": "ishu",
+    "branch": "lmr-confirm-bonus",
+    "llr": -0.2691278573105133,
+    "wins": 277,
+    "losses": 298,
+    "draws": 545,
     "workers": 0,
+    "sprtElo0": 0
+  },
+  {
+    "id": "6b3617487628cc4accf9b241",
+    "username": "fwoodruff",
+    "branch": "hindsight-beats-alpha",
+    "llr": -0.27867390408528314,
+    "wins": 9892,
+    "losses": 9838,
+    "draws": 19348,
+    "workers": 0,
+    "sprtElo0": 0.5
+  },
+  {
+    "id": "6b359c3f7628cc4accf9afb4",
+    "username": "fauzi2",
+    "branch": "pickmo",
+    "llr": -0.31845792056693895,
+    "wins": 3754,
+    "losses": 3760,
+    "draws": 7398,
+    "workers": 0,
+    "sprtElo0": 0
+  },
+  {
+    "id": "6b359ea07628cc4accf9afc5",
+    "username": "feeling4vibes",
+    "branch": "test/tweak-score-improvement-reduction-3-reb",
+    "llr": -0.38679109881046236,
+    "wins": 18683,
+    "losses": 18570,
+    "draws": 35881,
+    "workers": 1,
     "sprtElo0": 0.5
   },
   {
@@ -770,6 +671,28 @@
     "sprtElo0": 0
   },
   {
+    "id": "6b30facd9c2511510e77d2ed",
+    "username": "0x539",
+    "branch": "i16-rb",
+    "llr": -0.4447606033322603,
+    "wins": 27581,
+    "losses": 27723,
+    "draws": 54274,
+    "workers": 103,
+    "sprtElo0": -1.75
+  },
+  {
+    "id": "6b24638501de54bfcf119ca9",
+    "username": "Gruenerapfel",
+    "branch": "codex/previous-score-only",
+    "llr": -0.46173448945908335,
+    "wins": 42807,
+    "losses": 43012,
+    "draws": 85487,
+    "workers": 0,
+    "sprtElo0": -1.75
+  },
+  {
     "id": "6b34e30ba417f7728a1cdaca",
     "username": "nullmovelab",
     "branch": "hindsight-no-ttmove",
@@ -814,6 +737,17 @@
     "sprtElo0": 0
   },
   {
+    "id": "6b32d94d9c2511510e77d60a",
+    "username": "jimaster",
+    "branch": "nn-margin-nullmove-reduction",
+    "llr": -0.5644608134318785,
+    "wins": 15155,
+    "losses": 15118,
+    "draws": 30047,
+    "workers": 0,
+    "sprtElo0": 0
+  },
+  {
     "id": "6b34803ca417f7728a1cda29",
     "username": "kraftyrocks",
     "branch": "see-reuse",
@@ -847,17 +781,6 @@
     "sprtElo0": 0
   },
   {
-    "id": "6b3370359c2511510e77d69a",
-    "username": "ianfab",
-    "branch": "cfut_see",
-    "llr": -0.6755927055182768,
-    "wins": 2609,
-    "losses": 2642,
-    "draws": 4979,
-    "workers": 0,
-    "sprtElo0": 0.5
-  },
-  {
     "id": "6b347d27a417f7728a1cda25",
     "username": "kraftyrocks",
     "branch": "kpk-draw",
@@ -867,6 +790,17 @@
     "draws": 4498,
     "workers": 0,
     "sprtElo0": 0
+  },
+  {
+    "id": "6b3370359c2511510e77d69a",
+    "username": "ianfab",
+    "branch": "cfut_see",
+    "llr": -0.6892216519299785,
+    "wins": 2616,
+    "losses": 2650,
+    "draws": 4994,
+    "workers": 0,
+    "sprtElo0": 0.5
   },
   {
     "id": "6b3068799c2511510e77d106",
@@ -891,6 +825,17 @@
     "sprtElo0": 0.5
   },
   {
+    "id": "6b35e9897628cc4accf9b238",
+    "username": "penneponne",
+    "branch": "c2s/10b-tm-reply-surprise-balanced",
+    "llr": -0.8024625860196269,
+    "wins": 6840,
+    "losses": 6850,
+    "draws": 13298,
+    "workers": 0,
+    "sprtElo0": 0.5
+  },
+  {
     "id": "6b3423a935f9bcc46652de63",
     "username": "cooper",
     "branch": "tt-prefetch-next2",
@@ -909,6 +854,17 @@
     "wins": 2670,
     "losses": 2725,
     "draws": 5357,
+    "workers": 0,
+    "sprtElo0": 0
+  },
+  {
+    "id": "6b3559b3b484b58520d3fea7",
+    "username": "ianfab",
+    "branch": "se_effort",
+    "llr": -0.8441190176090531,
+    "wins": 5420,
+    "losses": 5461,
+    "draws": 10943,
     "workers": 0,
     "sprtElo0": 0
   },
@@ -977,6 +933,17 @@
     "draws": 24833,
     "workers": 0,
     "sprtElo0": -1.75
+  },
+  {
+    "id": "6b343a33a417f7728a1cd9ee",
+    "username": "penneponne",
+    "branch": "c2s/68d-mainhist-threats-compact",
+    "llr": -1.09747329986749,
+    "wins": 8201,
+    "losses": 8224,
+    "draws": 16089,
+    "workers": 4,
+    "sprtElo0": 0.5
   },
   {
     "id": "6b295ce2718fdce2b2196b66",
@@ -1177,15 +1144,15 @@
     "sprtElo0": 0
   },
   {
-    "id": "6b2b0625718fdce2b2196d0f",
-    "username": "Disservin",
-    "branch": "nnue-lab/error-head",
-    "llr": null,
-    "wins": 9807,
-    "losses": 9933,
-    "draws": 19594,
+    "id": "6b2a423d718fdce2b2196c4d",
+    "username": "rn",
+    "branch": "effort-transpositions",
+    "llr": -2.0740363469275716,
+    "wins": 96494,
+    "losses": 96091,
+    "draws": 217335,
     "workers": 0,
-    "sprtElo0": null
+    "sprtElo0": 0
   },
   {
     "id": "6b2dd48d718fdce2b2196f4c",
@@ -1199,20 +1166,20 @@
     "sprtElo0": null
   },
   {
-    "id": "6b355799b484b58520d3fe90",
-    "username": "vdv",
-    "branch": "master",
-    "llr": null,
-    "wins": 406,
-    "losses": 215,
-    "draws": 577,
-    "workers": 2,
-    "sprtElo0": null
-  },
-  {
     "id": "6b3557a7b484b58520d3fe92",
     "username": "vdv",
     "branch": "master",
+    "llr": null,
+    "wins": 565,
+    "losses": 351,
+    "draws": 890,
+    "workers": 1035,
+    "sprtElo0": null
+  },
+  {
+    "id": "6b3680e4aa4fe0e79e71fb12",
+    "username": "ishu",
+    "branch": "tune-eval-margins",
     "llr": null,
     "wins": 0,
     "losses": 0,
